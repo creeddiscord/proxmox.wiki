@@ -35,5 +35,5 @@ qBittorrent should then start checking for files and the progress bar should con
 
 If any of the files are adjusted, the torrent file will break so ensure that you are not editing any of the files.
 
-### Nice to know:
+Nice to know:
 For visual aid, if you have multiple torrents with the same name, right click on the torrent and click Rename.
