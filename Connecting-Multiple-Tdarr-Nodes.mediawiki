@@ -11,7 +11,7 @@ Proxmox: /opt/tdarr/configs/Tdarr_Node_Config.json <br>
 It'll look something like this:<br>
  {
    "nodeName": "odd-osprey",
-   serverIP": "0.0.0.0",
+   "serverIP": "0.0.0.0",
    "serverPort": "8266",
    "handbrakePath": "",
    "ffmpegPath": "",
