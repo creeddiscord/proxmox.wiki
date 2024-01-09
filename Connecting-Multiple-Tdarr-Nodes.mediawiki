@@ -63,6 +63,6 @@ Below is an example of my Windows PC Tdarr node connecting to an external Tdarr 
    "cronPluginUpdate": ""
  }
 <br>
-6. Once the changes have been saved, reboot the affect Tdarr servers and nodes.<br>
+6. Once the changes have been saved, reboot the affected Tdarr servers and nodes.<br>
 <br>
 Optional: Change the nodeName to something that makes sense, and to help you identify which node is for which machine.<br>
