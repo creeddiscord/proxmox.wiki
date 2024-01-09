@@ -36,7 +36,7 @@ By default the server port is 8266 and the web UI port is 8265<br>
 5. Now we need to adjust the pathTranslators. This is used to translate how the server sees a path compared to how your node sees the path.<br>
 In the server field, put the path that the server uses to access a library.<br>
 In the node field, put the path that the node uses to access a library.<br>
-Below is an example of my Windows node, connecting to an external Tdarr server on a Proxmox server.<br>
+Below is an example of my Windows PC Tdarr node connecting to an external Tdarr server on a Proxmox server.<br>
  {
    "nodeName": "Windows PC",
    "serverIP": "192.168.1.118",
