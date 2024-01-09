@@ -31,7 +31,7 @@ It'll look something like this:<br>
 <br>
 4. If you've changed your server port number, adjust according.<br>
 Do not get confused with the UI port.<br>
-By default the server port is 8266 and the UI port is 8265<br>
+By default the server port is 8266 and the web UI port is 8265<br>
 <br>
 5. Now we need to adjust the pathTranslators. This is used to translate how the server sees a path compared to how your node sees the path.<br>
 In the server field, put the path that the server uses to access a library.<br>
